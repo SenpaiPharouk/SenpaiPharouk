@@ -1,36 +1,84 @@
-# Hi, I'm Faruk 👋
+# Hi, I'm SenpaiPharouk 👋
 
-**Aspiring Cybersecurity Analyst | Network Security | Linux | Security Operations**
+### Aspiring SOC Analyst | Cybersecurity | Network Security | Linux
 
-I'm building practical cybersecurity skills through hands-on labs, security assessments and continuous learning.
+I'm an aspiring cybersecurity professional focused on Security Operations, threat detection, network security, and incident investigation.
 
-### 🔐 Technical Skills
-- **Operating Systems:** Linux, Kali Linux, Ubuntu
-- **Network Security:** TCP/IP, Nmap, Wireshark
-- **Penetration Testing:** Metasploit
-- **Virtualisation:** Oracle VirtualBox
-- **Version Control:** Git and GitHub
+I enjoy building hands-on cybersecurity labs, analysing network traffic, investigating vulnerabilities, and documenting practical security exercises.
 
-### 🧪 Featured Projects
+Currently developing my skills through practical projects and preparing for the **CompTIA Security+ certification**.
 
-**[Cybersecurity Homelab](https://github.com/SenpaiPharouk/Homelab)**
+---
 
-A hands-on cybersecurity environment using Kali Linux and Metasploitable 2.
+## 🔐 Technical Skills & Tools
 
-- Network reconnaissance with Nmap
-- Network traffic analysis with Wireshark
-- Controlled exploitation using Metasploit
-- Technical findings and remediation reports
+| Category | Technologies |
+|---|---|
+| Operating Systems | Kali Linux, Ubuntu, Linux |
+| Network Reconnaissance | Nmap, Netdiscover |
+| Network Analysis | Wireshark |
+| Exploitation | Metasploit |
+| Virtualisation | Oracle VirtualBox |
+| Version Control | Git, GitHub |
 
-### 🎯 Current Learning Goals
-- CompTIA Security+ preparation
-- Web application security testing
-- Vulnerability assessment
-- Windows and Active Directory security
-- SIEM and SOC operations
+## 🧪 Featured Projects
 
-### 📫 Connect
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/faruk-komolafe-2b3361449/)
-- GitHub: [@SenpaiPharouk](https://github.com/SenpaiPharouk)
+### 1. Cybersecurity Homelab
+[View Repository](https://github.com/SenpaiPharouk/Homelab)
 
-*Learning by doing. Building practical security skills one project at a time.*
+A practical cybersecurity laboratory built using Kali Linux and Metasploitable 2 in an isolated virtual environment.
+
+**Practical exercises include:**
+- Network discovery and port scanning with Nmap.
+- Network traffic analysis using Wireshark.
+- Vulnerability identification and assessment.
+- Controlled exploitation using Metasploit.
+- Technical documentation and security recommendations.
+
+### 2. Network Reconnaissance
+Practical exercises involving network discovery, port scanning, service identification, and vulnerability enumeration using Nmap.
+
+### 3. Network Traffic Analysis
+Hands-on packet analysis using Wireshark, including TCP communication, ICMP traffic, HTTP requests, and identification of unencrypted credentials in a controlled lab.
+
+### 4. Vulnerability Exploitation
+A controlled Metasploit exercise investigating the vsftpd 2.3.4 backdoor vulnerability in an isolated Metasploitable environment.
+
+---
+
+## 🎯 Current Learning Goals
+
+- Security Operations Centre (SOC) fundamentals.
+- CompTIA Security+ certification preparation.
+- SIEM tools and security monitoring.
+- Windows and Active Directory security.
+- Vulnerability assessment.
+- Web application security testing.
+- Incident detection and response.
+
+## 📚 Currently Exploring
+
+- Burp Suite
+- Nessus
+- Wazuh
+- Windows Server and Active Directory
+- Splunk
+
+## 💼 Career Interests
+
+Open to opportunities in:
+
+- Junior SOC Analyst
+- Security Operations Intern
+- Junior Cybersecurity Analyst
+- IT Support / Technical Support
+- Information Security Assistant
+
+## 🤝 Let's Connect
+
+- **GitHub:** [@SenpaiPharouk](https://github.com/SenpaiPharouk)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/faruk-komolafe-2b3361449/)
+
+---
+
+*Learning continuously. Building practically. Documenting every step.*
