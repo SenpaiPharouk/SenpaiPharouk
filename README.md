@@ -1,21 +1,36 @@
- Hi, I'm Faruk 👋
+# Hi, I'm Faruk 👋
 
-I'm learning offensive and defensive security hands-on, by building and attacki>
+**Aspiring Cybersecurity Analyst | Network Security | Linux | Security Operations**
 
-## 🛠️ Featured project: [Homelab](https://github.com/SenpaiPharouk/Homelab)
+I'm building practical cybersecurity skills through hands-on labs, security assessments and continuous learning.
 
-An ongoing, hands-on cybersecurity lab: reconnaissance, traffic analysis,
-and exploitation exercises against a vulnerable VM, in a fully isolated
-network I own. Every exercise is documented with raw output, screenshots,
-a findings report, and a lessons-learned log.
+### 🔐 Technical Skills
+- **Operating Systems:** Linux, Kali Linux, Ubuntu
+- **Network Security:** TCP/IP, Nmap, Wireshark
+- **Penetration Testing:** Metasploit
+- **Virtualisation:** Oracle VirtualBox
+- **Version Control:** Git and GitHub
 
-See the [full breakdown of projects →](https://github.com/SenpaiPharouk/Homelab>
+### 🧪 Featured Projects
 
-## 🧰 Tools I've used hands-on
-`Nmap` `Wireshark` `Metasploit` `Kali Linux` `VirtualBox` `Git/GitHub`
+**[Cybersecurity Homelab](https://github.com/SenpaiPharouk/Homelab)**
 
-## 📫 Connect
-- LinkedIn: https://www.linkedin.com/in/faruk-komolafe-2b3361449/
-- Email: pharoukkom@outlook.com
-- Instagram: https://www.instagram.com/pharouk_senpai?knvt=MW54NG01dHpwdXhkZw%3>
-- TikTok: https://www.tiktok.com/@farukkk1010
+A hands-on cybersecurity environment using Kali Linux and Metasploitable 2.
+
+- Network reconnaissance with Nmap
+- Network traffic analysis with Wireshark
+- Controlled exploitation using Metasploit
+- Technical findings and remediation reports
+
+### 🎯 Current Learning Goals
+- CompTIA Security+ preparation
+- Web application security testing
+- Vulnerability assessment
+- Windows and Active Directory security
+- SIEM and SOC operations
+
+### 📫 Connect
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/faruk-komolafe-2b3361449/)
+- GitHub: [@SenpaiPharouk](https://github.com/SenpaiPharouk)
+
+*Learning by doing. Building practical security skills one project at a time.*
