@@ -1,4 +1,4 @@
-# Hi, I'm SenpaiPharouk 👋
+# Hi, I'm Faruk
 
 ### Aspiring SOC Analyst | Cybersecurity | Network Security | Linux
 
@@ -10,7 +10,7 @@ Currently developing my skills through practical projects and preparing for the 
 
 ---
 
-## 🔐 Technical Skills & Tools
+## Technical Skills & Tools
 
 | Category | Technologies |
 |---|---|
@@ -21,7 +21,7 @@ Currently developing my skills through practical projects and preparing for the 
 | Virtualisation | Oracle VirtualBox |
 | Version Control | Git, GitHub |
 
-## 🧪 Featured Projects
+## Featured Projects
 
 ### 1. Cybersecurity Homelab
 [View Repository](https://github.com/SenpaiPharouk/Homelab)
@@ -46,7 +46,7 @@ A controlled Metasploit exercise investigating the vsftpd 2.3.4 backdoor vulnera
 
 ---
 
-## 🎯 Current Learning Goals
+## Current Learning Goals
 
 - Security Operations Centre (SOC) fundamentals.
 - CompTIA Security+ certification preparation.
@@ -56,7 +56,7 @@ A controlled Metasploit exercise investigating the vsftpd 2.3.4 backdoor vulnera
 - Web application security testing.
 - Incident detection and response.
 
-## 📚 Currently Exploring
+## Currently Exploring
 
 - Burp Suite
 - Nessus
@@ -64,7 +64,7 @@ A controlled Metasploit exercise investigating the vsftpd 2.3.4 backdoor vulnera
 - Windows Server and Active Directory
 - Splunk
 
-## 💼 Career Interests
+## Career Interests
 
 Open to opportunities in:
 
@@ -74,7 +74,7 @@ Open to opportunities in:
 - IT Support / Technical Support
 - Information Security Assistant
 
-## 🤝 Let's Connect
+## Let's Connect
 
 - **GitHub:** [@SenpaiPharouk](https://github.com/SenpaiPharouk)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/faruk-komolafe-2b3361449/)
